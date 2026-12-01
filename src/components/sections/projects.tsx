@@ -74,12 +74,13 @@ function JurisHubChatVisual() {
 function ProjectCover({ project }: { project: Project }) {
   if (project.image) {
     return (
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[6px] border border-border bg-muted">
+      <div className="overflow-hidden rounded-[6px] border border-border bg-muted">
         <Image
           src={project.image}
           alt={`${project.title} screenshot`}
-          fill
-          className="m-zoom object-cover object-top"
+          width={1920}
+          height={880}
+          className="m-zoom block h-auto w-full"
           sizes="(max-width: 1024px) 100vw, 56vw"
         />
       </div>
@@ -101,7 +102,7 @@ function FeaturedProject({
 }) {
   const href = project.links.demo || project.links.github || "#";
   return (
-    <article className="grid grid-cols-1 items-start gap-6 border-t border-border py-10 lg:grid-cols-12 lg:gap-8">
+    <article className="grid grid-cols-1 items-start gap-6 border-t border-border py-10 lg:grid-cols-12 lg:items-center lg:gap-8">
       {/* Left column (5 cols): always text first, never zig-zagged (layout-v4 rule) */}
       <div className="flex flex-col justify-between lg:col-span-5">
         <div>
@@ -298,12 +299,13 @@ export function Projects() {
             {previewProject && previewProject.image && (
               <div className="hidden lg:col-span-4 lg:block">
                 <div className="overflow-hidden rounded-[6px] border border-border bg-muted">
-                  <div className="relative aspect-[16/10] w-full overflow-hidden">
+                  <div className="overflow-hidden">
                     <Image
                       src={previewProject.image}
                       alt={`${previewProject.title} preview`}
-                      fill
-                      className="object-cover object-top"
+                      width={1920}
+                      height={880}
+                      className="block h-auto w-full"
                       sizes="380px"
                     />
                   </div>

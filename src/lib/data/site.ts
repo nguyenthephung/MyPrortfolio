@@ -11,7 +11,7 @@ export const site: SiteConfig = {
   avatarSrc: "/images/myAvatart.jpg",
   portfolioUrl: "https://thephung.vercel.app",
   resumeUrl: "/Nguyen_The_Phung_Resume.pdf",
-  bio: "I build reliable, high-concurrency banking systems. 1.5+ years shipping production features on Eximbank's Teller Platform at FPT Information System, with Java, Spring Boot 3, Kafka, Redis and Angular micro-frontends.",
+  bio: "I build reliable, high-concurrency banking systems. 2+ years shipping production features on Eximbank's Teller Platform at FPT Information System, with Java, Spring Boot 3, Kafka, Redis and Angular micro-frontends.",
   about: [
     "I'm a Full Stack Software Engineer at FPT Information System, where I went from intern to full-time engineer delivering production banking software for Eximbank. Day to day I work across a 14-service Spring Boot 3 platform and Angular Nx micro-frontends, owning features end to end, from the Oracle schema to the UI.",
     "The problems I enjoy most sit where money moves: idempotent fund transfers, maker-checker approvals that stay correct under concurrent clicks, and event-driven notification pipelines that don't lose messages. I care about systems that fail safely and are easy to reason about.",
@@ -24,7 +24,7 @@ export const site: SiteConfig = {
     "Micro-frontends with Angular Nx & Module Federation",
   ],
   stats: [
-    { value: "1.5+", label: "Years in production banking" },
+    { value: "2+", label: "Years in production banking" },
     { value: "14", label: "Microservices platform" },
     { value: "11", label: "Micro-frontends sharing one UI lib" },
     { value: "100+", label: "Security findings remediated" },

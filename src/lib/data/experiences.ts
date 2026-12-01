@@ -52,13 +52,13 @@ export const experiences: Experience[] = [
   {
     company: "FPT Information System",
     companyHref: "https://fpt-is.com",
-    totalPeriod: "Mar 2025 – Sep 2026",
+    totalPeriod: "Jul 2024 – Sep 2026",
     type: "Full-time",
     positions: [
       {
         title: "Full Stack Software Engineer",
         project: "Teller Platform · Eximbank",
-        period: "Dec 2025 – Sep 2026",
+        period: "May 2025 – Sep 2026",
         location: "Ho Chi Minh City",
         summary:
           "Developer in an 11-person dev team (7 engineers, 4 leads) alongside PM, BA, QC and design, owning features end to end with lead-reviewed merges across a 14-service Spring Boot 3 platform and Angular Nx micro-frontends.",
@@ -99,7 +99,7 @@ export const experiences: Experience[] = [
       {
         title: "Full Stack Software Engineer",
         project: "Corporate Internet Banking · Eximbank",
-        period: "Aug 2025 – Nov 2025",
+        period: "Nov 2024 – Apr 2025",
         location: "Ho Chi Minh City",
         summary:
           "Supported the final phase of a corporate banking platform ahead of go-live.",
@@ -116,14 +116,14 @@ export const experiences: Experience[] = [
       },
       {
         title: "Software Engineer Intern",
-        period: "Mar 2025 – Aug 2025",
+        period: "Jul 2024 – Oct 2024",
         location: "Ho Chi Minh City",
         bullets: [
           {
             text: "Rotated across 3 Java projects under senior mentorship, fixing defects and shipping small enhancements in large existing codebases.",
           },
           {
-            text: "Followed the team's code-review and merge process; converted to full-time after 6 months.",
+            text: "Followed the team's code-review and merge process; converted to full-time after 4 months.",
           },
         ],
         tech: ["Java", "Spring Boot", "Angular", "Git"],

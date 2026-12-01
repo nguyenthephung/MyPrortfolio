@@ -84,7 +84,7 @@ export default function OpenGraphImage() {
             color: "#525252",
           }}
         >
-          <span>1.5+ yrs production banking · 14 microservices · 11 micro-frontends</span>
+          <span>2+ yrs production banking · 14 microservices · 11 micro-frontends</span>
           <span style={{ color: "#1a4be0", fontWeight: 600 }}>thephung.vercel.app</span>
         </div>
       </div>
