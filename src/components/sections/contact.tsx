@@ -73,7 +73,7 @@ export function Contact() {
           <span className="font-medium text-foreground">
             Directory & channels
           </span>
-          <span>6 endpoints</span>
+          <span>{site.socials.length} endpoints</span>
         </div>
 
         <div className="divide-y divide-border border-y border-border">

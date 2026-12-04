@@ -7,7 +7,6 @@ export const site: SiteConfig = {
   tagline: "Java 17 · Spring Boot 3 · Fintech",
   location: "District 7, Ho Chi Minh City, Vietnam",
   email: "nguyenthephung61@gmail.com",
-  phone: "+84 867 951 141",
   avatarSrc: "/images/myAvatart.jpg",
   portfolioUrl: "https://thephung.vercel.app",
   resumeUrl: "/Nguyen_The_Phung_Resume.pdf",
@@ -47,12 +46,6 @@ export const site: SiteConfig = {
       href: "https://github.com/nguyenthephung",
       handle: "@nguyenthephung",
       icon: "github",
-    },
-    {
-      label: "Phone",
-      href: "tel:+84867951141",
-      handle: "+84 867 951 141",
-      icon: "phone",
     },
     {
       label: "Zalo",

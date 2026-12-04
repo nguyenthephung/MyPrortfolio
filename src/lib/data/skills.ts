@@ -83,12 +83,12 @@ export const education: Education = {
 
 export const certifications: Certification[] = [
   {
-    name: "IBM Full Stack Software Developer",
-    issuer: "Professional Certificate (Coursera)",
+    name: "AWS Cloud Technical Essentials",
+    issuer: "Coursera",
   },
   {
-    name: "Google Cloud: Cloud Engineer",
-    issuer: "Professional Certificate (Coursera)",
+    name: "Gemini for Developers",
+    issuer: "Coursera",
   },
 ];
 

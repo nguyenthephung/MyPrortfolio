@@ -17,7 +17,7 @@ export type SiteConfig = {
   tagline: string;
   location: string;
   email: string;
-  phone: string;
+  phone?: string;
   avatarSrc: string;
   bio: string;
   about: string[];
