@@ -29,7 +29,7 @@ export function Hero() {
           <div className="flex items-center gap-2">
             <span className="inline-block h-2 w-2 bg-primary" />
             <span className="font-medium text-foreground">
-              Open to backend & full-stack roles in fintech
+              Available immediately · Open to backend & full-stack roles in fintech
             </span>
           </div>
           <span className="hidden items-center gap-1.5 sm:inline-flex">

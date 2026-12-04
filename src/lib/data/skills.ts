@@ -6,7 +6,7 @@ export const skills: SkillGroup[] = [
     description: "Where I spend most of my time.",
     icon: "server",
     items: [
-      "Java",
+      "Java (Java 17)",
       "Spring Boot 3",
       "Spring MVC",
       "Spring Security",
@@ -25,9 +25,8 @@ export const skills: SkillGroup[] = [
     icon: "database",
     items: [
       "Apache Kafka",
-      "RabbitMQ",
       "WebSocket",
-      "Redis (Cache & Distributed Locks)",
+      "Redis (Session Caching & Redisson Distributed Locks)",
       "Oracle",
       "PostgreSQL",
       "MongoDB",
@@ -38,16 +37,14 @@ export const skills: SkillGroup[] = [
     description: "Shipping the UI end to end.",
     icon: "layout",
     items: [
-      "Angular",
+      "Angular (Angular 21)",
       "Nx",
       "Module Federation",
-      "React",
-      "Next.js",
       "TypeScript",
       "JavaScript",
-      "Tailwind CSS",
-      "Ant Design",
       "HTML5 / CSS3",
+      "Ant Design",
+      "Tailwind CSS",
     ],
   },
   {
@@ -59,39 +56,44 @@ export const skills: SkillGroup[] = [
       "Event-Driven Architecture",
       "Idempotency & Concurrency Control",
       "Docker",
-      "Kubernetes",
       "GitLab CI/CD",
       "Secure Coding (OWASP)",
-      "Agile / Scrum",
       "Jira",
       "Figma",
+      "Agile / Scrum",
     ],
   },
 ];
 
 export const education: Education = {
-  school: "VNUHCM – University of Science × Université Claude Bernard Lyon 1",
-  program: "Vietnam–France Dual-Degree Program",
+  school: "VNUHCM – University of Science & Université Claude Bernard Lyon 1",
+  program: "Vietnam-France Dual-Degree Program",
   period: "Sep 2021 – Sep 2025",
   degrees: [
     {
-      title: "B.S. in Computer Science",
-      detail: "VNUHCM – University of Science · Sep 2021 – Mar 2025",
+      title: "B.S. in Computer Science (Software Engineering)",
+      detail: "VNUHCM – University of Science, HCMC",
     },
     {
-      title: "B.Eng. in System Engineering",
-      detail: "Université Claude Bernard Lyon 1 · Sep 2021 – Sep 2025",
+      title: "B.Eng. in System Engineering (Joint Program)",
+      detail: "Université Claude Bernard Lyon 1",
     },
   ],
 };
 
 export const certifications: Certification[] = [
-  { name: "IBM Full Stack Software Developer", issuer: "IBM · Professional Certificate" },
-  { name: "Google Cloud: Cloud Engineer", issuer: "Google Cloud · Coursera" },
+  {
+    name: "IBM Full Stack Software Developer",
+    issuer: "Professional Certificate (Coursera)",
+  },
+  {
+    name: "Google Cloud: Cloud Engineer",
+    issuer: "Professional Certificate (Coursera)",
+  },
 ];
 
 export const languages: Language[] = [
   { name: "Vietnamese", level: "Native" },
-  { name: "English", level: "Intermediate" },
+  { name: "English", level: "Intermediate (reading & writing)" },
   { name: "French", level: "Intermediate · DELF B1" },
 ];

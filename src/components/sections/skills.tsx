@@ -7,26 +7,24 @@ import {
 } from "@/lib/data/skills";
 
 const brandIconMap: Record<string, { src: string; adaptDark?: boolean }> = {
-  Java: { src: "/icons/java.svg" },
+  "Java (Java 17)": { src: "/icons/java.svg" },
   "Spring Boot 3": { src: "/icons/spring.svg" },
   "Spring MVC": { src: "/icons/spring.svg" },
   "Spring Security": { src: "/icons/spring.svg" },
   "Spring Data JPA / Hibernate": { src: "/icons/spring.svg" },
   "Apache Kafka": { src: "/icons/kafka.svg", adaptDark: true },
-  RabbitMQ: { src: "/icons/rabbitmq.svg" },
-  "Redis (Cache & Distributed Locks)": { src: "/icons/redis.svg" },
+  "Redis (Session Caching & Redisson Distributed Locks)": {
+    src: "/icons/redis.svg",
+  },
   Oracle: { src: "/icons/oracle.svg" },
   PostgreSQL: { src: "/icons/postgres.svg" },
   MongoDB: { src: "/icons/mongodb.svg" },
-  Angular: { src: "/icons/angular.svg" },
+  "Angular (Angular 21)": { src: "/icons/angular.svg" },
   Nx: { src: "/icons/nx.svg", adaptDark: true },
-  React: { src: "/icons/react.svg" },
-  "Next.js": { src: "/icons/nextjs.svg", adaptDark: true },
   TypeScript: { src: "/icons/typescript.svg" },
   JavaScript: { src: "/icons/javascript.svg" },
   "Tailwind CSS": { src: "/icons/tailwindcss.svg" },
   Docker: { src: "/icons/docker.svg" },
-  Kubernetes: { src: "/icons/kubernetes.svg" },
   "GitLab CI/CD": { src: "/icons/gitlab.svg" },
   Jira: { src: "/icons/jira.svg" },
   Figma: { src: "/icons/figma.svg" },
@@ -43,13 +41,14 @@ const groupHeaderIcons: Record<string, string[]> = {
   Frontend: [
     "/icons/angular.svg",
     "/icons/nx.svg",
-    "/icons/react.svg",
     "/icons/typescript.svg",
+    "/icons/tailwindcss.svg",
   ],
   "Architecture & DevOps": [
     "/icons/docker.svg",
-    "/icons/kubernetes.svg",
     "/icons/gitlab.svg",
+    "/icons/jira.svg",
+    "/icons/figma.svg",
   ],
 };
 

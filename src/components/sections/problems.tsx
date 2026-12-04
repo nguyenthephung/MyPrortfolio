@@ -544,7 +544,7 @@ function MakerCheckerMicroFrontendDiagram() {
           FIG 02.4 · MAKER-CHECKER STATE MACHINE & 11 NX MICRO-FRONTENDS
         </span>
         <span className="rounded-[4px] bg-primary/12 px-2 py-0.5 text-primary">
-          Redisson + @Version · Angular Nx
+          Redisson + @Version · Angular 21 Nx
         </span>
       </div>
 
@@ -603,7 +603,7 @@ function MakerCheckerMicroFrontendDiagram() {
         </div>
         <div>
           <span className="text-muted-foreground">UI architecture:</span>{" "}
-          <span className="font-medium text-foreground">11 federated remotes</span>
+          <span className="font-medium text-foreground">25-module lib · 11 MFs</span>
         </div>
         <div>
           <span className="text-muted-foreground">Audit:</span>{" "}

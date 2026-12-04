@@ -5,7 +5,7 @@ export const highlights: Highlight[] = [
   {
     title: "Idempotent fund transfers & two-phase DB split",
     description:
-      "Write-ahead TX1 commits transfer(PROCESSING) and outbox_event with an Oracle unique constraint on (user_id, idem_key), releasing the DB connection before the 300ms Core ESB call; TX2 records the final state and outbox events.",
+      "Internal and over-the-counter national-ID transfers commit transfer(PROCESSING) and outbox_event in TX1 with an Oracle unique constraint on (user_id, idem_key), releasing the DB connection before the 300ms Core ESB call; TX2 records the final state.",
     tags: [
       "ULID / externalRef",
       "Write-ahead TX1/TX2",
@@ -38,11 +38,11 @@ export const highlights: Highlight[] = [
   {
     title: "Race-safe maker-checker & 11-remote micro-frontends",
     description:
-      "High-value branch transfers enforce maker ≠ checker RBAC with Redisson approval:{id} locks and @Version CAS so concurrent clicks resolve once, served across 11 Angular Nx Module Federation remotes with PII log masking.",
+      "High-value branch transfers enforce maker ≠ checker RBAC with Redisson distributed locks and @Version CAS so concurrent approvals resolve once, served via Angular 21 Nx Module Federation (25-module shared library across 11 remotes) with PII log masking.",
     tags: [
       "Maker ≠ Checker",
       "Redisson + @Version",
-      "Angular Nx (11 MFs)",
+      "Angular 21 Nx (25 mod / 11 MFs)",
       "PII Masking",
     ],
   },
@@ -52,36 +52,42 @@ export const experiences: Experience[] = [
   {
     company: "FPT Information System",
     companyHref: "https://fpt-is.com",
-    totalPeriod: "Jul 2024 – Sep 2026",
+    totalPeriod: "Aug 2024 – Sep 2026",
     type: "Full-time",
     positions: [
       {
         title: "Full Stack Software Engineer",
-        project: "Teller Platform · Eximbank",
-        period: "May 2025 – Sep 2026",
+        project: "Teller Platform & Corporate Internet Banking · Eximbank",
+        period: "Feb 2025 – Sep 2026",
         location: "Ho Chi Minh City",
-        summary:
-          "Developer in an 11-person dev team (7 engineers, 4 leads) alongside PM, BA, QC and design, owning features end to end with lead-reviewed merges across a 14-service Spring Boot 3 platform and Angular Nx micro-frontends.",
         bullets: [
           {
-            label: "Secure APIs",
-            text: "Built REST APIs with Spring MVC, Spring Data JPA and Oracle, secured by ES256 JWT and RBAC; integrated with core banking via an internal ESB that keeps core-specific payloads out of business logic.",
+            label: "Platform & Architecture",
+            text: "Delivered full-stack features in an 11-person team (7 engineers, 4 leads) across a 14-service Spring Boot 3 / Java 17 Teller Platform (a satellite channel/orchestration layer connecting to Core Banking via an internal ESB) and Angular 21 Nx micro-frontends (teller, customer, admin, cash, notification, approval).",
           },
           {
-            label: "Approval workflows",
-            text: "Developed the maker-checker flow enforcing maker ≠ checker role separation and concurrency control so simultaneous approvals resolve to a single outcome.",
+            label: "Security & Integration",
+            text: "Built secure REST APIs (Spring MVC, Spring Data JPA, Oracle) with ES256 JWT authentication, custom annotation-based RBAC, and Redis session caching; abstracted core-specific ESB payloads from business logic.",
           },
           {
-            label: "Fund transfer",
-            text: "Co-owned the transfer module across multiple transfer types: idempotency keys for duplicate submissions, a pending-verify state and reconciliation for core-banking timeouts.",
+            label: "Approval Workflows",
+            text: "Developed the maker-checker workflow enforcing role separation and concurrency control via Redisson distributed locks, so simultaneous approvals resolve to a single outcome.",
           },
           {
-            label: "Notification & audit",
-            text: "Worked on the Kafka notification pipeline (email, SMS, push, WebSocket) with an independent consumer per channel, and an audit trail recording who / what / when / where, linked by trace ID.",
+            label: "Fund Transfer Reliability",
+            text: "Co-developed the transfer module for internal transfers and over-the-counter send/receive by national ID; prevented duplicate submissions with idempotency keys and handled Core Banking timeouts via a pending-verify state and reconciliation instead of blind retries.",
           },
           {
-            label: "Micro-frontends",
-            text: "Contributed to the Liferay/JSP → Angular Module Federation migration and a shared UI library reused across 11 micro-frontends; implemented PII log masking for data-privacy compliance.",
+            label: "Notification & Audit Trail",
+            text: "Extended the Kafka notification pipeline across 4 channels (email, SMS, push, WebSocket) with an independent consumer per channel, and contributed to a trace-ID-linked audit trail.",
+          },
+          {
+            label: "Micro-frontend Migration & Privacy (Teller)",
+            text: "Contributed to the Liferay/JSP to Angular Module Federation migration, built reusable components in a 25-module shared library across 11 micro-frontends, and implemented PII log masking.",
+          },
+          {
+            label: "Corporate Internet Banking",
+            text: "Supported final-phase defect fixes and data-export enhancements; remediated 100+ static-analysis security findings (SQL injection, XSS, resource leaks, log forging), re-scanning until clean.",
           },
         ],
         tech: [
@@ -89,41 +95,21 @@ export const experiences: Experience[] = [
           "Spring Boot 3",
           "Spring Security",
           "Oracle",
-          "Kafka",
-          "Redis",
-          "Angular Nx",
+          "Apache Kafka",
+          "Redis / Redisson",
+          "Angular 21 Nx",
           "Module Federation",
+          "OWASP",
           "Docker",
         ],
       },
       {
-        title: "Full Stack Software Engineer",
-        project: "Corporate Internet Banking · Eximbank",
-        period: "Nov 2024 – Apr 2025",
-        location: "Ho Chi Minh City",
-        summary:
-          "Supported the final phase of a corporate banking platform ahead of go-live.",
-        bullets: [
-          {
-            text: "Fixed defects assigned by business analysts and delivered small enhancements such as data export.",
-          },
-          {
-            label: "Security",
-            text: "Remediated 100+ static-analysis findings (resource leaks, SQL injection, XSS, log forging and more), re-scanning until clean.",
-          },
-        ],
-        tech: ["Java", "Spring Boot", "Angular", "OWASP", "Static analysis"],
-      },
-      {
         title: "Software Engineer Intern",
-        period: "Jul 2024 – Oct 2024",
+        period: "Aug 2024 – Jan 2025",
         location: "Ho Chi Minh City",
         bullets: [
           {
-            text: "Rotated across 3 Java projects under senior mentorship, fixing defects and shipping small enhancements in large existing codebases.",
-          },
-          {
-            text: "Followed the team's code-review and merge process; converted to full-time after 4 months.",
+            text: "Rotated across 3 Java projects during a 6-month internship (BVBank/HDBank-based banking training, internal InternHub, and early Corporate Internet Banking support), fixing defects under senior mentorship; promoted directly to full-time upon completion.",
           },
         ],
         tech: ["Java", "Spring Boot", "Angular", "Git"],
@@ -143,7 +129,7 @@ export const experiences: Experience[] = [
           "Brain-computer interface (BCI) research, bridging signal processing, ML and app delivery.",
         bullets: [
           {
-            text: "Built a real-time EEG signal-processing pipeline with FastAPI + Python, reducing end-to-end latency by ~40%.",
+            text: "Built a real-time EEG signal processing pipeline (FastAPI, Python) cutting end-to-end latency by ~40%.",
           },
           {
             text: "Integrated ML emotion-detection models with Unity games to enable brain-controlled interactions.",

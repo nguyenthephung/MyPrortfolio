@@ -69,7 +69,7 @@ export default function OpenGraphImage() {
               maxWidth: "880px",
             }}
           >
-            Spring Boot 3 · Idempotent transfers · Maker-checker concurrency · Kafka pipelines · Angular Nx
+            Java 17 · Spring Boot 3 · Idempotent transfers · Redisson maker-checker · Kafka · Angular 21 Nx
           </div>
         </div>
 
